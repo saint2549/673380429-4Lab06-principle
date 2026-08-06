@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>About Me</title>
+</head>
+<body>
+    <h1>เกี่ยวกับฉัน (About Me)</h1>
+    <p><strong>ชื่อ-นามสกุล:</strong> <span th:text="${studentName}">ชื่อ นามสกุล</span></p>
+    <p><strong>รหัสนักศึกษา:</strong> <span th:text="${studentId}">รหัส</span></p>
+    <p><strong>แนะนำตัว:</strong> <span th:text="${bio}">คำแนะนำตัวสั้นๆ</span></p>
+    
+    <hr>
+    <a href="/">กลับหน้าหลัก (Home)</a>
+</body>
+</html>
